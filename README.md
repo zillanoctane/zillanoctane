@@ -50,3 +50,10 @@
 </picture>
 
 ###
+
+<div align="center">
+  
+ ![snake gif](https://github.com/zillanoctane/zillanoctane/blob/output/github-snake-dark.svg)
+</div>
+
+
