@@ -67,3 +67,8 @@ Here are some ideas to get you started:
 </picture>
 
 ###
+
+<div align="center">
+
+  ![snake gif](https://github.com/zillanoctane/zillanoctane/blob/output/github-snake-dark.svg)
+</div>
